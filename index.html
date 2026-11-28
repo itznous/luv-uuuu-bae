@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For Tasneem ♡</title>
+<style>
+:root{--bg1:#fde4ee;--bg2:#fff5f8;--card:#fff;--inner1:#fbeaf3;--inner2:#fffaf9;--title:#b8446f;--text:#8a5a6b;--btn1:#f08cb4;--btn2:#cf5a8a;--line:#f1d3df;--soft:#b9889a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#2a1620;--bg2:#1d1017;--card:#2b1a23;--inner1:#35202b;--inner2:#2e1b25;--title:#f08cb4;--text:#e2bccb;--line:#4a2d3a;--soft:#a67587}}
+:root[data-theme="dark"]{--bg1:#2a1620;--bg2:#1d1017;--card:#2b1a23;--inner1:#35202b;--inner2:#2e1b25;--title:#f08cb4;--text:#e2bccb;--line:#4a2d3a;--soft:#a67587}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:linear-gradient(180deg,var(--bg1),var(--bg2));font-family:'Noto Serif',Georgia,serif;color:var(--text);display:flex;flex-direction:column;align-items:center;padding:20px 14px;overflow-x:hidden}
+.page{width:100%;max-width:440px;background:var(--card);border-radius:36px;padding:32px 18px 28px;box-shadow:0 20px 50px rgba(207,90,138,.15);text-align:center}
+.letter{font-size:19px;line-height:1.9;margin:6px 8px 26px}
+.box{border:1px solid var(--line);border-radius:30px;padding:28px 18px;background:linear-gradient(180deg,var(--inner1),var(--inner2))}
+.q{font-size:44px;color:var(--btn1);letter-spacing:6px}
+h1{font-size:34px;line-height:1.25;color:var(--title);margin:10px 0 18px}
+p{font-size:20px;line-height:1.75;margin:0 0 18px}
+p.i{font-style:italic}
+button{display:block;width:100%;font-family:'Roboto',Arial,sans-serif;font-weight:700;font-size:18px;border-radius:40px;padding:17px 12px;cursor:pointer;margin-top:14px;transition:transform .15s}
+button:active{transform:scale(.97)}
+.yes{border:0;color:#fff;background:linear-gradient(90deg,var(--btn1),var(--btn2));box-shadow:0 8px 20px rgba(207,90,138,.35);text-transform:uppercase;font-size:17px}
+.hug{background:transparent;border:1px solid var(--line);color:var(--title);width:78%;margin-inline:auto;padding:14px}
+.orn{margin-top:26px;font-size:34px;color:var(--soft);letter-spacing:14px}
+.foot{margin-top:22px;color:var(--soft);font-family:'Roboto',Arial,sans-serif;font-weight:400;font-size:16px}
+#done{display:none}
+a.wa{display:none;margin-top:18px;text-decoration:none;font-family:'Roboto',Arial,sans-serif;font-weight:700;font-size:17px;color:#fff;background:linear-gradient(90deg,#34c76b,#1fa855);border-radius:40px;padding:16px 12px;box-shadow:0 8px 20px rgba(31,168,85,.3)}
+.big{font-size:60px;margin:6px 0}
+.heart{position:fixed;bottom:-30px;font-size:26px;animation:up 3.5s linear forwards;pointer-events:none}
+@keyframes up{to{transform:translateY(-110vh);opacity:0}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="letter">…and every day with you feels like home.<br>I love you, my baby girl. Always yours</div>
+  <div class="box" id="ask">
+    <div class="q">♡</div>
+    <h1>Will you be mine forever, Tasneem?</h1>
+    <p>I don’t just want to call you my baby girl. I want to call you mine, officially. I want to make memories with you, care for you, and keep choosing you — not just today, but every day. ♡</p>
+    <p class="i">I choose you. Will you choose me too?</p>
+    <button class="yes" id="yes">Yes! I’m your wife! 💗</button>
+    <button class="hug" id="hug">I need a hug first 🥺</button>
+  </div>
+  <div class="box" id="done">
+    <div class="big" id="bigE">💗</div>
+    <h1 id="dt"></h1>
+    <p id="dp"></p>
+    <a class="wa" id="wa" href="#" target="_blank" rel="noopener">Tell him on WhatsApp 💬</a>
+    <button class="hug" id="back" style="display:none">Okay, I’m ready now ♡</button>
+  </div>
+  <div class="orn">♡ ✦ ♡</div>
+</div>
+<div class="foot">Made with love, just for Tasneem ♡</div>
+<script>
+function hearts(n){for(var i=0;i<n;i++){var h=document.createElement('div');h.className='heart';h.textContent=['💗','💖','💕','🌸'][i%4];h.style.left=Math.random()*95+'%';h.style.animationDelay=(Math.random()*1.2)+'s';document.body.appendChild(h);setTimeout(function(x){x.remove()},5000,h)}}
+function show(e,t,p,back){document.getElementById('wa').style.display='none';document.getElementById('ask').style.display='none';var d=document.getElementById('done');d.style.display='block';document.getElementById('bigE').textContent=e;document.getElementById('dt').textContent=t;document.getElementById('dp').textContent=p;document.getElementById('back').style.display=back?'block':'none'}
+document.getElementById('yes').onclick=function(){show('💍','You said yes! 🎉','Officially mine. I’m the happiest person in the world right now. I love you, my baby girl ♡',false);var w=document.getElementById('wa');w.href='https://api.whatsapp.com/send?phone=249969909980&text=Yes!%20I%E2%80%99m%20yours%20forever%20%F0%9F%92%97%E2%98%BA%EF%B8%8F';w.style.display='block';hearts(40)};
+document.getElementById('hug').onclick=function(){show('🫂','Come here, baby…','*the biggest, warmest, longest hug* Better now? I’m right here, and I’m not going anywhere ♡',true);hearts(15)};
+document.getElementById('back').onclick=function(){document.getElementById('done').style.display='none';document.getElementById('ask').style.display='block'};
+</script>
+</body>
+</html>
